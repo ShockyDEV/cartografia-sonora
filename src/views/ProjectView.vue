@@ -5,7 +5,7 @@ import { TARGETS } from '@/data'
 import { RELATIONS, RELATION_ORDER } from '@/data/vocabulary'
 
 // Everything on this page comes from the minutes of the first meeting of the
-// project (6 November 2026). What the minutes leave open is listed as open.
+// project (6 November 2026).
 const results = [
   { title: 'Una aplicación web', text: 'Un mapa interactivo con dos maneras de usarlo: la de quien visita el territorio y la del aula.' },
   { title: 'Una ruta piloto', text: `${TARGETS.stops} puntos de escucha señalizados sobre el terreno.` },
@@ -47,16 +47,6 @@ const calendar = [
   { from: 12, to: 12, when: 'Diciembre', what: 'Fin del proyecto.' },
 ]
 const months = ['E', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D']
-
-const open = [
-  'Las 30 piezas, y los lugares que traen consigo.',
-  'El modelo definitivo de ficha: hasta dónde llega el análisis musical y el del texto.',
-  'Los ocho puntos de la ruta.',
-  'Las seis situaciones de aprendizaje: a qué curso va cada una, cuántas a Primaria y cuántas a ESO, y todo lo que el currículo pide escribir de ellas.',
-  'Derechos y consentimientos de las grabaciones.',
-  'Los dos convenios con entidades del territorio.',
-  'El nombre, el logotipo y la dirección definitivos de esta web.',
-]
 </script>
 
 <template>
@@ -117,16 +107,6 @@ const open = [
         </ol>
       </div>
     </section>
-
-    <section id="pendiente" class="open" aria-labelledby="open-title">
-      <div>
-        <h2 id="open-title" class="cs-display section-title">Qué falta por <em>decidir</em></h2>
-        <p class="open__text">Esta web es una versión de trabajo. Lo que hoy enseña son piezas y lugares de ejemplo, puestos para probar cómo se lee el modelo. Esto es lo que aún no está cerrado:</p>
-      </div>
-      <ul class="open__list">
-        <li v-for="item in open" :key="item">{{ item }}</li>
-      </ul>
-    </section>
   </div>
 </template>
 
@@ -174,15 +154,9 @@ const open = [
 @keyframes grow { from { transform: scaleX(0); } to { transform: none; } }
 .plan__rows p { margin-top: 6px; }
 
-.open { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 64px; padding: 72px var(--gutter) 96px; background: var(--stone-tint); scroll-margin-top: 80px; }
-.open .section-title em { color: var(--stone-deep); }
-.open__text { margin-top: 18px; max-width: 36em; }
-.open__list { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; border-top: 1.5px solid var(--ink); }
-.open__list li { position: relative; padding: 14px 0 14px 30px; border-bottom: 1px solid rgba(33, 28, 23, 0.16); font-size: 18px; }
-.open__list li::before { content: ''; position: absolute; left: 2px; top: 21px; width: 12px; height: 12px; border: 2px solid var(--ink); border-radius: 999px; }
 
 @media (max-width: 960px) {
-  .about, .model__head, .model__sheet, .open { grid-template-columns: minmax(0, 1fr); }
+  .about, .model__head, .model__sheet { grid-template-columns: minmax(0, 1fr); }
   .results__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .model__relations { grid-template-columns: minmax(0, 1fr); }
 }

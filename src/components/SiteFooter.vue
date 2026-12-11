@@ -17,7 +17,7 @@ const hills = [
         <div class="footer__brand">
           <BrandMark :size="44" />
           <p class="cs-display footer__name">Cartografía <em>sonora</em></p>
-          <p class="footer__claim">La música de tradición oral de la provincia de Salamanca, cada canción en su lugar.</p>
+          <p class="footer__claim">La música de tradición oral de la provincia de Salamanca, documentada y situada en su territorio.</p>
         </div>
         <nav class="footer__links" aria-label="Pie de página">
           <div>
@@ -35,7 +35,6 @@ const hills = [
             <h2 class="cs-mono">Proyecto</h2>
             <router-link :to="{ name: 'project' }">Qué es</router-link>
             <router-link :to="{ name: 'project', hash: '#calendario' }">Calendario</router-link>
-            <router-link :to="{ name: 'project', hash: '#pendiente' }">Qué falta</router-link>
           </div>
         </nav>
       </div>

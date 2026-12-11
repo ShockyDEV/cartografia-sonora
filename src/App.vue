@@ -1,7 +1,6 @@
 <script setup>
 import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import SampleNotice from '@/components/SampleNotice.vue'
 import SiteFooter from '@/components/SiteFooter.vue'
 import SiteHeader from '@/components/SiteHeader.vue'
 import { useMode } from '@/composables/useMode'
@@ -34,7 +33,6 @@ function skip() {
 
 <template>
   <a href="#" class="skip cs-screen" @click.prevent="skip">Saltar al contenido</a>
-  <SampleNotice class="cs-screen" />
   <SiteHeader class="cs-screen" />
   <main id="main" ref="main" class="main" tabindex="-1">
     <router-view />

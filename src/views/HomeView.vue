@@ -11,8 +11,8 @@ import { PIECES, TARGETS, mainAnchor, mainPlace, mapPoints } from '@/data'
 import { RELATIONS, RELATION_ORDER } from '@/data/vocabulary'
 import { SECTIONS } from '@/utils/sections'
 
-const headline = ['Cada', 'canción,']
-const headlineEnd = ['en', 'su', 'lugar.']
+const headline = ['Patrimonio', 'musical']
+const headlineEnd = ['de', 'tradición', 'oral']
 
 // The plate of the hero: three hills and a listening point on each. It is a
 // drawing, not the map: the real one comes right below.
@@ -52,7 +52,7 @@ const featured = computed(() => PIECES.slice(0, 4).map((piece, i) => ({ piece, p
     <!-- Hero -->
     <section class="intro">
       <div class="intro__copy">
-        <p class="cs-mono intro__kicker"><i></i>Cartografía sonora · Provincia de Salamanca</p>
+        <p class="intro__kicker">Proyecto ALFA · Grupos DIDEROT y LEA</p>
         <h1 class="cs-display intro__title">
           <!-- Each word rises on its own, so the words are separate boxes with no
                space between them: a screen reader gets the sentence whole. -->
@@ -96,7 +96,6 @@ const featured = computed(() => PIECES.slice(0, 4).map((piece, i) => ({ piece, p
           <RelationMark :relation="relation.key" :size="40" />
           <h3 class="cs-display way__title">{{ relation.label }}</h3>
           <p>{{ relation.description }}</p>
-          <span class="cs-mono way__by">Lo anota {{ relation.group }}</span>
         </li>
       </ul>
     </section>
@@ -164,8 +163,7 @@ const featured = computed(() => PIECES.slice(0, 4).map((piece, i) => ({ piece, p
 /* ---------- hero ---------- */
 .intro { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); align-items: center; gap: 40px 56px; padding: 56px var(--gutter) 72px; }
 .intro__copy { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
-.intro__kicker { display: flex; align-items: center; gap: 10px; color: var(--muted); animation: cs-rise 0.6s var(--ease) both; }
-.intro__kicker i { width: 9px; height: 9px; border-radius: 999px; background: var(--vitor); box-shadow: 0 0 0 4px var(--vitor-tint); }
+.intro__kicker { padding-left: 12px; border-left: 3px solid var(--vitor); color: var(--muted); font-size: 15px; font-weight: 500; animation: cs-rise 0.6s var(--ease) both; }
 .intro__title { font-size: clamp(54px, 8.4vw, 132px); line-height: 0.94; }
 .intro__title em { display: block; color: var(--vitor); }
 .intro__word { display: inline-block; margin-right: 0.22em; animation: cs-rise 0.75s var(--ease) both; animation-delay: calc(90ms + var(--i) * 70ms); }
@@ -201,7 +199,6 @@ const featured = computed(() => PIECES.slice(0, 4).map((piece, i) => ({ piece, p
 .way + .way { padding-left: 32px; border-left: 1px solid var(--line); }
 .way__title { font-size: clamp(24px, 2.4vw, 32px); font-weight: 520; }
 .way p { color: var(--muted); }
-.way__by { margin-top: auto; padding-top: 8px; color: var(--ink); font-size: 11px; }
 
 /* ---------- map preview ---------- */
 .preview { padding: 0 var(--gutter) 88px; }
