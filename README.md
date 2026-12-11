@@ -86,7 +86,7 @@ tests/            coherencia de los datos
 
 ## Diseño
 
-Identidad propia, con [DigiFolk](https://digifolk.usal.es) como referencia de gusto y no como plantilla. La idea es *un mapa que se escucha*:
+Identidad propia, con [DigiFolk](https://digifolk.usal.es) como referencia de gusto y no como plantilla. La guía completa está en [docs/diseno.md](docs/diseno.md). La idea es *un mapa que se escucha*:
 
 - **Curvas de nivel** que son a la vez relieve y onda sonora; se generan con una semilla, no son imágenes.
 - **Forma de onda** bajo los títulos y en el reproductor.
@@ -102,7 +102,7 @@ Las del equipo de DigiFolk: el código y sus comentarios en inglés, y los comen
 
 ## Pendiente
 
-Lo que la primera reunión dejó abierto está recogido en la propia web, en `#/proyecto` («Qué falta por decidir»). Para el código, lo que falta es:
+Lo que la primera reunión dejó abierto está recogido en la propia web, en `#/proyecto` («Qué falta por decidir»). Qué pide el proyecto, la normativa revisada y las decisiones tomadas sin confirmar están en [docs/proyecto.md](docs/proyecto.md); el contexto para seguir trabajando con Claude, en [CLAUDE.md](CLAUDE.md). Para el código, lo que falta es:
 
 - Los datos reales: las 30 piezas, sus lugares y los 8 puntos de la ruta.
 - Las seis situaciones de aprendizaje, redactadas: curso, fundamentación curricular, metodología y evaluación de cada una.
